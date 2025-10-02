@@ -1,9 +1,9 @@
+import { BorderRadius, Colors, Shadows } from '@/constants/theme';
+import { useColorScheme } from '@/hooks/use-color-scheme';
 import React from 'react';
 import { Dimensions, StyleSheet } from 'react-native';
 import { LineChart } from 'react-native-chart-kit';
 import { ThemedView } from './themed-view';
-import { useColorScheme } from '@/hooks/use-color-scheme';
-import { Colors, BorderRadius, Shadows } from '@/constants/theme';
 
 const screenWidth = Dimensions.get('window').width;
 
@@ -57,7 +57,7 @@ export function PriceGraph({ data, labels }: PriceGraphProps) {
         width={screenWidth - 64}
         height={160}
         chartConfig={chartConfig}
-        bezier
+        bezier={false}
         style={styles.chart}
         withInnerLines={false}
         withOuterLines={false}
